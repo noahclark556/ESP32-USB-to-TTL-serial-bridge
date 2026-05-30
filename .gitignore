@@ -1,0 +1,17 @@
+# PlatformIO / build
+.pio/
+build/
+
+# Editor
+.vscode/
+.idea/
+
+# Generated sdkconfig (regenerated from sdkconfig.defaults on build).
+# Keep sdkconfig.defaults committed; ignore everything else.
+sdkconfig
+sdkconfig.*
+!sdkconfig.defaults
+
+# OS
+.DS_Store
+Thumbs.db
